@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+
+# Local runtime outputs
+artifacts/tmp/
+
+# Trained model weights and training checkpoints (very large)
+artifacts/models/
+checkpoints/
+*.pt
+*.pth
+*.safetensors
+

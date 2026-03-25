@@ -1,0 +1,11 @@
+order_id,customer_id,status,last_update,eta_days,payment_state,shipping_partner
+ORD-10001,CUST-501,in_transit,2026-03-25 09:15,2,paid,BlueDart
+ORD-10002,CUST-502,processing,2026-03-25 08:40,4,paid,Delhivery
+ORD-10003,CUST-503,delivered,2026-03-24 17:10,0,paid,Ekart
+ORD-10004,CUST-504,cancelled,2026-03-24 11:55,0,refund_pending,XpressBees
+ORD-10005,CUST-505,out_for_delivery,2026-03-25 07:30,0,paid,Ekart
+ORD-10006,CUST-506,delivery_delayed,2026-03-25 10:05,3,paid,BlueDart
+ORD-10007,CUST-507,returned,2026-03-23 19:25,0,refund_processed,Delhivery
+ORD-10008,CUST-508,in_transit,2026-03-25 09:50,1,paid,XpressBees
+ORD-10009,CUST-509,processing,2026-03-25 08:10,5,paid,Ekart
+ORD-10010,CUST-510,refund_requested,2026-03-25 10:45,0,refund_pending,BlueDart

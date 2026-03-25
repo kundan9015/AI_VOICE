@@ -1,0 +1,98 @@
+text,intent,split
+Where is my order right now?,order_status,train
+Can you track my shipment?,order_status,train
+I need the status of order 1234,order_status,train
+Where is order ORD-10001 right now?,order_status,train
+Check status for my order ID ORD-10002,order_status,train
+"My order id is ORD-10003, please share delivery status",order_status,train
+Track order ORD-10008 and tell latest update,order_status,train
+Give me details for order ORD-10009,order_status,train
+Has my package been dispatched?,order_status,train
+Tell me where my delivery is,order_status,train
+My order has not arrived yet,order_status,train
+Please cancel my order immediately,cancel_order,train
+I want to stop this purchase,cancel_order,train
+How do I cancel order 550?,cancel_order,train
+Cancel the item before shipping,cancel_order,train
+I changed my mind cancel it,cancel_order,train
+Can I revoke my order?,cancel_order,train
+I want a refund for my product,refund_request,train
+Please return my money,refund_request,train
+How can I claim a refund?,refund_request,train
+Refund my last payment,refund_request,train
+The product is defective I need refund,refund_request,train
+I returned my item where is refund?,refund_request,train
+My subscription did not renew,subscription_issue,train
+I cannot manage my plan,subscription_issue,train
+Upgrade my subscription failed,subscription_issue,train
+Subscription payment went wrong,subscription_issue,train
+Cancel auto renewal on my account,subscription_issue,train
+My premium plan is missing,subscription_issue,train
+My payment failed on checkout,payment_issue,train
+I was charged twice,payment_issue,train
+Card transaction declined but money deducted,payment_issue,train
+Billing amount is incorrect,payment_issue,train
+Why did payment not go through?,payment_issue,train
+I see an unauthorized charge,payment_issue,train
+The app is not working,technical_support,train
+I got an error while logging in,technical_support,train
+Website keeps crashing,technical_support,train
+Feature is broken on my device,technical_support,train
+I cannot open the dashboard,technical_support,train
+Something is wrong with the service,technical_support,train
+I need to update my email address,account_update,train
+How can I change my profile details?,account_update,train
+Update my phone number,account_update,train
+Change account name please,account_update,train
+I want to edit my personal info,account_update,train
+Help me update billing address,account_update,train
+Why is shipping taking so long?,shipping_delay,train
+My package is delayed,shipping_delay,train
+Delivery date keeps moving,shipping_delay,train
+Shipment is late again,shipping_delay,train
+Order says in transit for many days,shipping_delay,train
+When will delayed package arrive?,shipping_delay,train
+I forgot my password,password_reset,train
+Help me reset login password,password_reset,train
+Password reset link is not working,password_reset,train
+Cannot access account due to password,password_reset,train
+I need a new password immediately,password_reset,train
+Recover my account password,password_reset,train
+Connect me to human support,speak_to_agent,train
+I want to talk to a real agent,speak_to_agent,train
+Can I speak with customer representative?,speak_to_agent,train
+Transfer this to a support person,speak_to_agent,train
+I need live agent assistance,speak_to_agent,train
+Please connect call to executive,speak_to_agent,train
+Track order 9911 please,order_status,val
+Need update on shipment status,order_status,val
+Where is order ORD-10005?,order_status,val
+Cancel purchase now,cancel_order,val
+Stop my order process,cancel_order,val
+Process my refund quickly,refund_request,val
+Money back request for order,refund_request,val
+My plan disappeared after payment,subscription_issue,val
+Subscription activation failed,subscription_issue,val
+Double charged on card,payment_issue,val
+Payment error keeps appearing,payment_issue,val
+System throws error on checkout,technical_support,val
+App bug after update,technical_support,val
+Change my registered email,account_update,val
+Update account information,account_update,val
+Delivery is delayed by one week,shipping_delay,val
+Shipping stuck for days,shipping_delay,val
+Reset password for my profile,password_reset,val
+I cannot login forgot password,password_reset,val
+Need human help right now,speak_to_agent,val
+Let me speak with agent,speak_to_agent,val
+Where can I track order number?,order_status,test
+my order id is ORD-10001 what is the status?,order_status,test
+Cancel my latest order please,cancel_order,test
+I need a refund now,refund_request,test
+My subscription renewal failed today,subscription_issue,test
+Why was my payment declined?,payment_issue,test
+Website is broken and slow,technical_support,test
+Please update my account phone,account_update,test
+Order delivery is very late,shipping_delay,test
+Send me password reset link,password_reset,test
+Transfer me to support executive,speak_to_agent,test

@@ -1,0 +1,17 @@
+app:
+  name: "AI Voice Bot"
+  version: "1.0.0"
+  log_level: "INFO"
+
+model:
+  asr_model_name: "openai/whisper-tiny.en"
+  intent_model_dir: "artifacts/models/intent_model"
+  intent_base_model: "distilbert-base-uncased"
+  response_model_name: "google/flan-t5-small"
+
+audio:
+  input_sample_rate: 16000
+
+paths:
+  temp_dir: "artifacts/tmp"
+  metrics_dir: "artifacts/metrics"

@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Simple Support Box</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="/static/styles.css" />
+  </head>
+  <body>
+    <main class="page">
+      <section class="chat-box">
+        <header class="box-header">
+          <h1>Support Box</h1>
+          <a href="/docs" target="_blank" rel="noreferrer">API Docs</a>
+        </header>
+
+        <div id="messages" class="messages" aria-live="polite"></div>
+
+        <div class="meta-row">
+          <span><strong>Intent:</strong> <span id="intent">-</span></span>
+          <span><strong>Confidence:</strong> <span id="confidence">-</span></span>
+        </div>
+
+        <footer class="box-footer">
+          <div class="text-row">
+            <input id="textQuery" type="text" placeholder="Type your query..." />
+            <button id="textAskBtn" class="btn btn-primary">Send</button>
+          </div>
+
+          <div class="voice-row">
+            <input id="audioFile" type="file" accept="audio/*" />
+            <button id="recordMicBtn" class="btn btn-secondary">Record 6s</button>
+            <button id="voiceAskBtn" class="btn btn-primary">Send Voice</button>
+          </div>
+          <p id="status" class="status">Ready.</p>
+        </footer>
+      </section>
+    </main>
+
+    <script src="/static/app.js"></script>
+  </body>
+</html>
